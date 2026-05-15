@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>大会日程 | フォートパルス</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:#071326;
+      color:white;
+      min-height:100vh;
+    }
+
+    .header{
+      width:100%;
+      padding:25px 40px;
+      background:#0d1b33;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:900;
+      color:#40dfff;
+    }
+
+    .back-btn{
+      background:#132544;
+      color:white;
+      padding:14px 22px;
+      border-radius:16px;
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    .container{
+      max-width:1400px;
+      margin:auto;
+      padding:40px;
+    }
+
+    .title{
+      font-size:70px;
+      font-weight:900;
+      margin-bottom:15px;
+    }
+
+    .subtitle{
+      color:#94a3b8;
+      font-size:20px;
+      margin-bottom:40px;
+    }
+
+    .iframe-box{
+      width:100%;
+      height:900px;
+      border-radius:30px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.08);
+      background:#0d1b33;
+      box-shadow:0 0 30px rgba(64,223,255,0.08);
+    }
+
+    iframe{
+      width:100%;
+      height:100%;
+      border:none;
+      background:white;
+    }
+
+    .warning{
+      margin-top:25px;
+      color:#94a3b8;
+      line-height:1.8;
+    }
+
+    @media(max-width:900px){
+
+      .container{
+        padding:20px;
+      }
+
+      .title{
+        font-size:48px;
+      }
+
+      .iframe-box{
+        height:700px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="logo">
+      フォートパルス
+    </div>
+
+    <a href="index.html" class="back-btn">
+      ← 戻る
+    </a>
+
+  </header>
+
+  <main class="container">
+
+    <h1 class="title">
+      大会日程
+    </h1>
+
+    <p class="subtitle">
+      FortniteTrackerの大会ページを表示
+    </p>
+
+    <div class="iframe-box">
+
+      <iframe
+        src="https://fortnitetracker.com/events?region=ASIA">
+      </iframe>
+
+    </div>
+
+    <p class="warning">
+      ※表示されない場合はFortniteTracker側の埋め込み制限です。
+    </p>
+
+  </main>
+
+</body>
+</html>
